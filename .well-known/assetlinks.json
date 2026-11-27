@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "uz.linguauz.app",
+      "sha256_cert_fingerprints": [
+        "52:AF:61:C6:3D:E1:F8:7E:B8:4C:E4:E4:B0:8A:45:36:69:69:71:D9:79:EC:EB:BE:77:90:2D:A3:B6:1F:80:E9"
+      ]
+    }
+  }
+]
